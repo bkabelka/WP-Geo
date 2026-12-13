@@ -146,9 +146,8 @@ class WPGeo_Widget extends WP_Widget {
 	 * @return string Output.
 	 */
 	function add_widget_map( $args = null ) {
-		global $wpgeo, $post;
+		global $wpgeo;
 		$wp_geo_options = get_option( 'wp_geo_options' );
-		$current_post = $post->ID;
 		
 		$html_js = '';
 		$markers_js = '';
