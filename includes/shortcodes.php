@@ -48,7 +48,7 @@ if ( ! function_exists( 'shortcode_wpgeo_title' ) ) {
 		$atts = wp_parse_args( $atts, array(
 			'default_to_post_title' => true
 		) );
-		return get_wpgeo_title( $post->ID, $atts['default_to_post_title'] );
+		return esc_html( get_wpgeo_title( $post->ID, $atts['default_to_post_title'] ) );
 	}
 	add_shortcode( 'wpgeo_title', 'shortcode_wpgeo_title' );
 }
